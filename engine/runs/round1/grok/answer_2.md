@@ -1,0 +1,63 @@
+The peaks sit on the three drop paths so the rock hits a joint, not a span. Each peak is a tripod; load stays axial and spreads through a braced hex frame to six anchors.
+
+```json
+{
+  "name": "Tripod Crown",
+  "nodes": [
+    [0.5500, 0.0000, 0.0000],
+    [0.2750, 0.4763, 0.0000],
+    [-0.2750, 0.4763, 0.0000],
+    [-0.5500, 0.0000, 0.0000],
+    [-0.2750, -0.4763, 0.0000],
+    [0.2750, -0.4763, 0.0000],
+    [0.5500, 0.0000, 0.5500],
+    [0.2750, 0.4763, 0.5500],
+    [-0.2750, 0.4763, 0.5500],
+    [-0.5500, 0.0000, 0.5500],
+    [-0.2750, -0.4763, 0.5500],
+    [0.2750, -0.4763, 0.5500],
+    [0.0000, 0.0000, 0.7200],
+    [0.0000, 0.0000, 0.9500],
+    [0.1800, 0.1200, 0.9500],
+    [-0.1800, -0.1200, 0.9500]
+  ],
+  "members": [
+    [0, 6],
+    [1, 7],
+    [2, 8],
+    [3, 9],
+    [4, 10],
+    [5, 11],
+    [6, 7],
+    [7, 8],
+    [8, 9],
+    [9, 10],
+    [10, 11],
+    [11, 6],
+    [0, 7],
+    [1, 8],
+    [2, 9],
+    [3, 10],
+    [4, 11],
+    [5, 6],
+    [12, 6],
+    [12, 7],
+    [12, 9],
+    [12, 10],
+    [14, 6],
+    [14, 7],
+    [13, 8],
+    [13, 11],
+    [15, 9],
+    [15, 10],
+    [13, 12],
+    [14, 12],
+    [15, 12],
+    [13, 14],
+    [13, 15],
+    [0, 1],
+    [3, 4]
+  ],
+  "explanation": "Peaks sit on the three drop paths, each the high point of a tripod. The rock hits a node, so the blow is compression and tension, not bending. A braced hex frame, central hub, and ridge spread force to six anchors. If one joint pins, other paths still hold the rock above the tent."
+}
+```

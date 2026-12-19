@@ -1,0 +1,23 @@
+Sticks 57 and 217 meet at node 17 at an angle of 18.3° (min 20°).
+Sticks 61 and 221 meet at node 21 at an angle of 18.3° (min 20°).
+Sticks 66 and 159 meet at node 18 at an angle of 17.8° (min 20°).
+Sticks 70 and 164 meet at node 22 at an angle of 17.8° (min 20°).
+Sticks 81 and 82 meet at node 45 at an angle of 16.9° (min 20°).
+Sticks 84 and 85 meet at node 46 at an angle of 16.8° (min 20°).
+Sticks 87 and 88 meet at node 47 at an angle of 16.9° (min 20°).
+Sticks 90 and 91 meet at node 48 at an angle of 16.8° (min 20°).
+Sticks 93 and 94 meet at node 49 at an angle of 16.9° (min 20°).
+Sticks 96 and 97 meet at node 50 at an angle of 16.8° (min 20°).
+... and 40 more pairs of sticks that meet at too narrow an angle.
+Total stick length is 87.55 m (budget 20.0 m).
+Sticks 8 (nodes 8-9) and 82 (nodes 17-45) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 9 (nodes 9-10) and 85 (nodes 18-46) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 10 (nodes 10-11) and 88 (nodes 19-47) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 11 (nodes 11-12) and 91 (nodes 20-48) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 12 (nodes 12-13) and 94 (nodes 21-49) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 13 (nodes 13-14) and 97 (nodes 22-50) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 14 (nodes 14-15) and 100 (nodes 23-51) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 15 (nodes 15-8) and 103 (nodes 16-52) come 2.9 cm close without sharing a node (min 5 cm).
+Sticks 24 (nodes 8-17) and 33 (nodes 9-16) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 25 (nodes 9-18) and 34 (nodes 10-17) come 0.0 cm close without sharing a node (min 5 cm).
+... and 196 more pairs of sticks that are too close.

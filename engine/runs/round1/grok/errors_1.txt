@@ -1,0 +1,9 @@
+Sticks 2 and 6 meet at node 3 at an angle of 15.5° (min 20°).
+Sticks 2 and 10 meet at node 3 at an angle of 7.9° (min 20°).
+Sticks 3 and 7 meet at node 4 at an angle of 19.9° (min 20°).
+Sticks 4 and 8 meet at node 5 at an angle of 7.9° (min 20°).
+Sticks 4 and 12 meet at node 5 at an angle of 15.5° (min 20°).
+Sticks 5 and 13 meet at node 6 at an angle of 19.9° (min 20°).
+Sticks 2 (nodes 0-3) and 8 (nodes 1-5) come 2.4 cm close without sharing a node (min 5 cm).
+Sticks 4 (nodes 0-5) and 10 (nodes 2-3) come 2.4 cm close without sharing a node (min 5 cm).
+Sticks 8 (nodes 1-5) and 10 (nodes 2-3) come 4.0 cm close without sharing a node (min 5 cm).

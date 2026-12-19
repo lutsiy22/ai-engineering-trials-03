@@ -1,0 +1,196 @@
+{
+ "round": 2,
+ "models": {
+  "deepseek": {
+   "label": "DeepSeek V4.1",
+   "name": "Braced Octa-Pyramid Shelter",
+   "score": 30,
+   "runs": [
+    30,
+    30,
+    30
+   ],
+   "median_hit": [
+    -0.18,
+    -0.12
+   ],
+   "fail_level": null,
+   "fail_why": null,
+   "rock_z_min": 0.104,
+   "box_move_mm": 0.0,
+   "broken_nodes": 1,
+   "nodes": 33,
+   "first_breaks": [
+    {
+     "t": 0.82,
+     "node": 21,
+     "xyz": [
+      -0.137,
+      -0.137,
+      0.74
+     ],
+     "anchor": false
+    }
+   ],
+   "length_m": 19.9,
+   "members": 68
+  },
+  "gemini": {
+   "label": "Gemini 4 Carbon",
+   "name": "Glancing Arch Space Shield",
+   "score": 30,
+   "runs": [
+    30,
+    30,
+    30
+   ],
+   "median_hit": [
+    -0.18,
+    -0.12
+   ],
+   "fail_level": null,
+   "fail_why": null,
+   "rock_z_min": 0.104,
+   "box_move_mm": 0.5,
+   "broken_nodes": 6,
+   "nodes": 36,
+   "first_breaks": [
+    {
+     "t": 0.83,
+     "node": 8,
+     "xyz": [
+      -0.27,
+      -0.03,
+      0.6
+     ],
+     "anchor": false
+    },
+    {
+     "t": 0.83,
+     "node": 9,
+     "xyz": [
+      -0.09,
+      -0.03,
+      0.6
+     ],
+     "anchor": false
+    },
+    {
+     "t": 0.85,
+     "node": 26,
+     "xyz": [
+      -0.27,
+      0.34,
+      0.0
+     ],
+     "anchor": true
+    },
+    {
+     "t": 0.85,
+     "node": 30,
+     "xyz": [
+      -0.27,
+      0.53,
+      0.0
+     ],
+     "anchor": true
+    },
+    {
+     "t": 0.87,
+     "node": 5,
+     "xyz": [
+      -0.09,
+      0.36,
+      0.405
+     ],
+     "anchor": false
+    },
+    {
+     "t": 0.88,
+     "node": 0,
+     "xyz": [
+      -0.27,
+      -0.34,
+      0.405
+     ],
+     "anchor": false
+    }
+   ],
+   "length_m": 19.9,
+   "members": 55
+  },
+  "gpt": {
+   "label": "GPT-6.3 Astra",
+   "name": "Glancing Blow",
+   "score": 30,
+   "runs": [
+    10,
+    30,
+    30
+   ],
+   "median_hit": [
+    -0.18,
+    -0.12
+   ],
+   "fail_level": null,
+   "fail_why": null,
+   "rock_z_min": 0.104,
+   "box_move_mm": 0.0,
+   "broken_nodes": 0,
+   "nodes": 42,
+   "first_breaks": [],
+   "length_m": 19.02,
+   "members": 50
+  },
+  "kimi": {
+   "label": "Kimi K3.1 Pro",
+   "name": "Twin Pyramid Truss Mk II",
+   "score": 30,
+   "runs": [
+    21,
+    30,
+    30
+   ],
+   "median_hit": [
+    -0.18,
+    -0.12
+   ],
+   "fail_level": null,
+   "fail_why": null,
+   "rock_z_min": 0.104,
+   "box_move_mm": 1.2,
+   "broken_nodes": 2,
+   "nodes": 24,
+   "first_breaks": [
+    {
+     "t": 0.8,
+     "node": 0,
+     "xyz": [
+      0.0,
+      0.0,
+      0.96
+     ],
+     "anchor": false
+    },
+    {
+     "t": 0.8,
+     "node": 11,
+     "xyz": [
+      -0.195,
+      -0.195,
+      0.755
+     ],
+     "anchor": false
+    }
+   ],
+   "length_m": 19.36,
+   "members": 50
+  }
+ },
+ "ranking": [
+  "gpt",
+  "kimi",
+  "deepseek",
+  "gemini"
+ ]
+}

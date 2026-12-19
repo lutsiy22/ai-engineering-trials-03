@@ -1,0 +1,164 @@
+[
+ {
+  "model": "anthropic/claude-fable-5.2",
+  "tag": "round1/claude/1",
+  "cost": 2.810816,
+  "prompt_tokens": 1352,
+  "completion_tokens": 70000,
+  "seconds": 777,
+  "at": "2026-12-17 09:26:32"
+ },
+ {
+  "model": "anthropic/claude-fable-5.2",
+  "tag": "round1/claude/2",
+  "cost": 2.811456,
+  "prompt_tokens": 1432,
+  "completion_tokens": 70000,
+  "seconds": 755,
+  "at": "2026-12-17 09:39:07"
+ },
+ {
+  "model": "openai/gpt-6.3-astra",
+  "tag": "round1/gpt/1",
+  "cost": 0.152568,
+  "prompt_tokens": 961,
+  "completion_tokens": 3622,
+  "seconds": 115,
+  "at": "2026-12-17 20:41:26"
+ },
+ {
+  "model": "google/gemini-4-carbon",
+  "tag": "round1/gemini/1",
+  "cost": 1.314896,
+  "prompt_tokens": 1044,
+  "completion_tokens": 65536,
+  "seconds": 863,
+  "at": "2026-12-17 20:55:49"
+ },
+ {
+  "model": "google/gemini-4-carbon",
+  "tag": "round1/gemini/2",
+  "cost": 0.902832,
+  "prompt_tokens": 1103,
+  "completion_tokens": 44921,
+  "seconds": 599,
+  "at": "2026-12-17 21:05:48"
+ },
+ {
+  "model": "x-ai/grok-4.7",
+  "tag": "round1/grok/1",
+  "cost": 0.721154,
+  "prompt_tokens": 2206,
+  "completion_tokens": 119745,
+  "seconds": 1656,
+  "at": "2026-12-17 21:33:24"
+ },
+ {
+  "model": "x-ai/grok-4.7",
+  "tag": "round1/grok/2",
+  "cost": 0.622886,
+  "prompt_tokens": 3202,
+  "completion_tokens": 103035,
+  "seconds": 666,
+  "at": "2026-12-17 21:44:29"
+ },
+ {
+  "model": "qwen/qwen4-max",
+  "tag": "round1/qwen/1",
+  "cost": 0.30072915,
+  "prompt_tokens": 1038,
+  "completion_tokens": 70000,
+  "seconds": 897,
+  "at": "2026-12-17 21:59:27"
+ },
+ {
+  "model": "qwen/qwen4-max",
+  "tag": "round1/qwen/2",
+  "cost": 0.3008289,
+  "prompt_tokens": 1108,
+  "completion_tokens": 70000,
+  "seconds": 995,
+  "at": "2026-12-17 22:16:02"
+ },
+ {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "tag": "round1/kimi/1",
+  "cost": 0.39505,
+  "prompt_tokens": 1040,
+  "completion_tokens": 39297,
+  "seconds": 209,
+  "at": "2026-12-17 22:19:30"
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "tag": "round1/deepseek/1",
+  "cost": 0.01955901,
+  "prompt_tokens": 989,
+  "completion_tokens": 64900,
+  "seconds": 277,
+  "at": "2026-12-17 22:24:08"
+ },
+ {
+  "model": "openai/gpt-6.3-astra",
+  "tag": "round2/gpt/1",
+  "cost": 0.068464,
+  "prompt_tokens": 1975,
+  "completion_tokens": 1218,
+  "seconds": 15,
+  "at": "2026-12-17 23:59:29"
+ },
+ {
+  "model": "google/gemini-4-carbon",
+  "tag": "round2/gemini/1",
+  "cost": 0.928612,
+  "prompt_tokens": 2433,
+  "completion_tokens": 45944,
+  "seconds": 582,
+  "at": "2026-12-18 00:09:11"
+ },
+ {
+  "model": "x-ai/grok-4.7",
+  "tag": "round2/grok/1",
+  "cost": 0.44677,
+  "prompt_tokens": 2690,
+  "completion_tokens": 73853,
+  "seconds": 390,
+  "at": "2026-12-18 00:15:42"
+ },
+ {
+  "model": "x-ai/grok-4.7",
+  "tag": "round2/grok/2",
+  "cost": 0.656664,
+  "prompt_tokens": 6018,
+  "completion_tokens": 108110,
+  "seconds": 539,
+  "at": "2026-12-18 00:24:40"
+ },
+ {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "tag": "round2/kimi/1",
+  "cost": 0.0873654,
+  "prompt_tokens": 1672,
+  "completion_tokens": 11716,
+  "seconds": 66,
+  "at": "2026-12-18 00:25:47"
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "tag": "round2/deepseek/1",
+  "cost": 0.006438636,
+  "prompt_tokens": 1851,
+  "completion_tokens": 12744,
+  "seconds": 37,
+  "at": "2026-12-18 00:26:24"
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "tag": "round2/deepseek/2",
+  "cost": 0.00160982,
+  "prompt_tokens": 3623,
+  "completion_tokens": 4973,
+  "seconds": 24,
+  "at": "2026-12-18 00:26:48"
+ }
+]

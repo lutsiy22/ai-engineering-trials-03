@@ -1,0 +1,93 @@
+{
+ "name": "Twin Pyramid Truss Mk II",
+ "level": 28,
+ "z_release": 3.8,
+ "hit": [
+  0.18,
+  0.12
+ ],
+ "v_max": 7.28,
+ "energy_max_J": 79.5,
+ "fail": null,
+ "box_move_mm": 0.7,
+ "rock_z_min": 0.104,
+ "broken_nodes": 3,
+ "nodes": 24,
+ "first_breaks": [
+  {
+   "t": 0.77,
+   "node": 0,
+   "xyz": [
+    0.0,
+    0.0,
+    0.96
+   ],
+   "anchor": false
+  },
+  {
+   "t": 0.77,
+   "node": 9,
+   "xyz": [
+    0.195,
+    0.195,
+    0.755
+   ],
+   "anchor": false
+  },
+  {
+   "t": 0.8,
+   "node": 13,
+   "xyz": [
+    0.195,
+    0.0,
+    0.755
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 50,
+ "length_m": 19.36,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.6,
+  "thr_m": 0.04,
+  "anchor": 3.0,
+  "rock_r": 0.12,
+  "rock_m": 3.0,
+  "z0": 1.0,
+  "dz": 0.1,
+  "hits": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    -0.18,
+    -0.12
+   ],
+   [
+    0.18,
+    0.12
+   ]
+  ],
+  "box": {
+   "size": [
+    0.6,
+    0.6,
+    0.4
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "mass": 30.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}
